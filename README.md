@@ -12,11 +12,7 @@ https://github.com/user-attachments/assets/0384a118-03ef-42aa-aeda-c14c96c2ab07
 <!-- <video src='demo.mov' type="video/mp4" controls></video> -->
 <!-- </video> -->
 
-I will work on it once I finish my final. Currently, it is in my stm32 project and merge in with a lot of irrevlent functions.  
-
-Not sure if rbc has this library. 
-
-anyway. 
+It is in my stm32 project and merge in with a lot of irrevlent functions.  
 
 ## Hardware configuration
 
