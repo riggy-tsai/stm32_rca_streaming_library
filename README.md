@@ -45,9 +45,5 @@ SPI1_MOSI - [260 ohms] -──┘             (Connect it together)
 GND ────────────────────────────────► GND (Video/Audio GND)
 
 
-If you have any problem. Please feel free to drop an issue to me or like send me a email. I will my best to answer it within a few days 
-
-Output is impressive. If you have spare time, you can also add another DMA buffer for audio effect. That should cost one more pins and 1 more resistor or something like that 
-
 I have tested this on STM#2f103 and it works there. The effect is going to be more impressive if we have used stmf4 series board but ask your hardware 
 
